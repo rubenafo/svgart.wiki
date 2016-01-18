@@ -5,7 +5,7 @@ This wiki contains some technical documentation about the features available in 
 # Nodes
 
 SVGart currently provides two nodes:
-* Shape node, which generates SVG figures
+* Shape node, which generates SVG elements (Circles, Rectangles, Groups, etc)
 * SVG node, which generates the final SVG document containing everything
 
 ## Shape node
