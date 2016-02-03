@@ -10,4 +10,5 @@ SVGart currently provides two nodes:
 
 ## Flow approach
 
-By defining a set of linked nodes, svgart allows you to create SVG elements and attach them into a one, valid SVG document. The whole structure of the document is stored using a Javascript representation of the SVG standard that can be written to a file, thus generating a SVG document that can be rendered by a SVG engine (e.g. Firefox, Chrome)
+By defining a set of linked nodes, svgart allows you to create SVG elements and attach them into a one, valid SVG document. 
+The whole structure of the document is stored using a Javascript representation of the SVG standard that can be written to a file, thus generating a SVG document that can be rendered by a SVG engine (e.g. Firefox, Chrome)
